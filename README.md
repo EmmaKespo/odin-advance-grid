@@ -1,1 +1,1 @@
-# odin-advance-grid
+for this exercise i created a dynamic grid layout with 3 coloums and 4 rows making sure it respond properly when resizing the browswer # odin-advance-grid
